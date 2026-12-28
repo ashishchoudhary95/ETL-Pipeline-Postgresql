@@ -1,0 +1,21 @@
+database:
+  customers_table: customers
+  audit_table: etl_run_history
+
+files:
+  raw_directory: data/raw
+  processed_directory: data/processed
+  archive_directory: data/archive
+
+logging:
+  level: INFO
+  max_size_mb: 1
+  backup_count: 5
+
+pipeline:
+  archive_enabled: true
+  notifications_enabled: true
+
+retry:
+  attempts: 3
+  delay_seconds: 2
