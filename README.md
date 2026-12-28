@@ -1101,26 +1101,3 @@ You are free to use, modify, and distribute this project for educational and per
 
 ---
 
-# 👨‍💻 Author
-
-**Abhishek**
-
-B.Tech Computer Science Engineering
-
-Data Analytics • Data Engineering • Software Development
-
-GitHub: **https://github.com/Abhishek-Savita-3012**
-
-LinkedIn: **https://linkedin.com/in/abhishek-savita-b41961276**
-
----
-
-<p align="center">
-
-### ⭐ Thank you for visiting this repository! ⭐
-
-If you found this project useful, don't forget to leave a star.
-
-**Happy Coding! 🚀**
-
-</p>
